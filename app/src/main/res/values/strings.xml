@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OneButton Keyboard</string>
+    <string name="ime_name">OneButton Keyboard (1 Key)</string>
+    <string name="subtype_en_us">English (1-Button)</string>
+</resources>
