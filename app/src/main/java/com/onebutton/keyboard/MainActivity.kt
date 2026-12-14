@@ -79,13 +79,13 @@ class MainActivity : Activity() {
         }
 
         container.addView(TextView(this).apply {
-            text = "OneButton Keyboard"
+            text = "Jiro's Keyboard"
             textSize = 26f
             setTextColor(0xFFF8FAFC.toInt())
             typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
         })
         container.addView(TextView(this).apply {
-            text = "1 button (\"${KeyboardConfig.BUTTON_LABEL}\"). Types \"${KeyboardConfig.PHRASE}\"."
+            text = "1-button keyboard featuring \"${KeyboardConfig.BUTTON_LABEL}\"."
             textSize = 14f
             setTextColor(0xFF94A3B8.toInt())
             setPadding(0, dp(4), 0, dp(16))
@@ -111,13 +111,13 @@ class MainActivity : Activity() {
         val testCard = createCard()
         testCard.addView(sectionTitle("2. Test Sandbox"))
         testCard.addView(TextView(this).apply {
-            text = "Tap the field below after selecting OneButton Keyboard to test the 1-button keyboard."
+            text = "Tap the field below after selecting Jiro's Keyboard to test the 1-button keyboard."
             textSize = 12.5f
             setTextColor(0xFF94A3B8.toInt())
             setPadding(0, 0, 0, dp(8))
         })
         sandboxEditText = EditText(this).apply {
-            hint = "Tap here to type ${KeyboardConfig.PHRASE}..."
+            hint = "Tap here to type the surpise word."
             setHintTextColor(0xFF64748B.toInt())
             setTextColor(0xFFF1F5F9.toInt())
             textSize = 15f
